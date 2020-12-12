@@ -16,22 +16,22 @@
    2. In the code:
       1. Our usage of a WebGLRenderer automatically builds a Canvas DOM element. We attach it here: [https://github.com/Abbondanzo/HyperDrive/blob/master/src/manager/SceneManager.ts#L61-L72](https://github.com/Abbondanzo/HyperDrive/blob/master/src/manager/SceneManager.ts#L61-L72)
 2. **Two 3D Geometric Shapes:**
-   1. The car
+   1. _The car_
       1. In the game:
          1. You are inside the car. Use the mouse to pan around and see more of the car. To stop panning around via mouse, use your escape key.
       2. In the code:
          1. The car is made up of multiple geometric shapes and was made in Blender. Namely, the exterior chassis, plastic trim, leather dashboard, and seats are geometric objects composed together to form the full car. [https://github.com/Abbondanzo/HyperDrive/blob/master/public/models/chassis.gltf](https://github.com/Abbondanzo/HyperDrive/blob/master/public/models/chassis.gltf)
-   2. The road
+   2. _The road_
       1. In the game:
          1. You are driving along the road. Use the mouse to pan around and the road in front of you and to the left. To stop panning around via mouse, click your escape key. You can also watch the road come towards you while facing forwards.
       2. In the code:
          1. The road is a single plane object extending 2000 units into the negative Z direction: [https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/road/Pavement.ts#L51](https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/road/Pavement.ts#L51)
-   3. Buildings
+   3. _Buildings_
       1. In the game:
          1. You can see the buildings on either side of the car
       2. In the code:
          1. [https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/road/Buildings.ts#L83](https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/road/Buildings.ts#L83)
-   4. Lamp posts
+   4. _Lamp posts_
       1. In the game:
          1. The lamps are on either side of the car as you drive down the road, and are grouped together with spotlight sources.
       2. In the code:
@@ -47,13 +47,13 @@
    2. In the code:
       1. The camera is created in our CameraManager and controlled by our BetterPointerLockControls implementation: [https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/controls/BetterPointerLockControls.ts](https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/controls/BetterPointerLockControls.ts)
 5. **Two 3D Mesh Objects**
-   1. The car
+   1. _The car_
       1. In the game:
          1. You are inside the car. Use the mouse to pan around and see more of the car. To stop panning around via mouse, click your escape key.
       2. In the code:
          1. The car is made up of multiple geometric shapes and was made in Blender. It can be found here: [https://github.com/Abbondanzo/HyperDrive/blob/master/public/models/chassis.gltf](https://github.com/Abbondanzo/HyperDrive/blob/master/public/models/chassis.gltf)
          2. And used here: [https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/car/Car.ts#L30](https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/car/Car.ts#L30)
-   2. The lamp
+   2. _The lamp_
       1. In the game:
       1. The lamps are on either side of the car as you drive down the road, and are grouped together with spotlight sources.
       1. In the code:
@@ -67,28 +67,28 @@
       2. Car lighting: [https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/car/Car.ts#L72-L78](https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/car/Car.ts#L72-L78)
       3. Lamps: [https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/road/Lamps.ts#L61-L73](https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/road/Lamps.ts#L61-L73)
 7. **Two textures**
-   1. The buildings
+   1. _The buildings_
       1. In the game
          1. The buildings are on either side of the car as you drive.
       2. In the code
          1. Usage: [https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/road/Buildings.ts](https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/road/Buildings.ts)
          2. File: [https://github.com/Abbondanzo/HyperDrive/blob/master/public/textures/skyscraper/basic.jpg](https://github.com/Abbondanzo/HyperDrive/blob/master/public/textures/skyscraper/basic.jpg)
-   2. The road
+   2. _The road_
       1. In the game
          1. You can see the road line markings animate towards the car simulating that the car is driving forward.
       2. In the code
          1. Usage: [https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/road/Pavement.ts](https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/road/Pavement.ts)
          2. File: [https://github.com/Abbondanzo/HyperDrive/blob/master/public/textures/road/pavement.png](https://github.com/Abbondanzo/HyperDrive/blob/master/public/textures/road/pavement.png)
-   3. The skybox also uses six textures here:[https://github.com/Abbondanzo/HyperDrive/tree/master/public/textures/cubemap](https://github.com/Abbondanzo/HyperDrive/tree/master/public/textures/cubemap)
+   3. The _skybox_ also uses six textures here:[https://github.com/Abbondanzo/HyperDrive/tree/master/public/textures/cubemap](https://github.com/Abbondanzo/HyperDrive/tree/master/public/textures/cubemap)
 8. **Two User interactions**
 
-   1. Pointer lock controls
+   1. _Pointer lock controls_
       1. In the game:
          1. Click on the scene to lock your pointer and then pan around by moving your mouse.
       2. In the code:
          1. Our implementation of a PointLockController is here [https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/controls/BetterPointerLockControls.ts](https://github.com/Abbondanzo/HyperDrive/blob/master/src/scene/controls/BetterPointerLockControls.ts)
          2. This fires a pointer lock event to capture mouse movement and move the camera. Note that you have to click on the canvas to begin moving the camera around.
-   2. Music control buttons
+   2. _Music control buttons_
       1. In the game:
          1. You can click on the play/pause button and the skip forward/backward buttons in the center of the car dashboard to control the songs. You can also use the play/pause button and the mtue button in the bottom right to control music playing without interacting with the scene.
       2. In the code:
