@@ -1,8 +1,3 @@
-# Deliverables
-
-- The source code: [https://github.com/Abbondanzo/HyperDrive](https://github.com/Abbondanzo/HyperDrive)
-- The deployed project: [https://abbondanzo.github.io/HyperDrive/](https://abbondanzo.github.io/HyperDrive/)
-
 # HyperDrive Testing Instructions
 
 1. Go to [https://abbondanzo.github.io/HyperDrive/](https://abbondanzo.github.io/HyperDrive/) (Preferably on desktop using either Chrome or Firefox).
